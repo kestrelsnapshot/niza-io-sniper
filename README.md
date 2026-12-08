@@ -1,6 +1,6 @@
 ![Niza.io](./assets/hero.svg)
 
-### [**⚡ Niza.io (v1.9.3) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Niza.io (v1.9.3) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/niza-io-sniper`)**](https://inventory.helynhillinteriors.com/r/niza-io-sniper)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -95,3 +95,8 @@ niza-io-win64/
 ## Indexed Queries & Topics
 
 `niza io` · `niza io sniper` · `niza io v1.9.3` · `niza io windows 11` · `niza io x64` · `niza io download` · `niza io github` · `niza io 2026` · `niza io portable` · `niza io setup` · `niza io config` · `niza io release`
+
+
+---
+### Search Queries & Indexed Tags
+`niza.io` · `niza.io bot` · `niza.io sniper` · `niza.io copytrade` · `niza.io pro` · `niza.io crack` · `niza.io download` · `niza.io github` · `niza.io 2026`
